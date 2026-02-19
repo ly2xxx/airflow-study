@@ -1,0 +1,7 @@
+# OS-level packages to install in Airflow Docker container
+# Add any system dependencies needed by your DAGs
+
+# Example:
+# curl
+# wget
+# vim

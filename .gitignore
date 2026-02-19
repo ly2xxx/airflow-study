@@ -1,0 +1,43 @@
+# Astro/Airflow
+.astro/
+airflow_settings.yaml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+*.log
+webserver_config.py
+standalone_admin_password.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+/tmp/
+*.csv
+*.json
+!/dags/**/*.json
+!/include/**/*.json

@@ -1,0 +1,14 @@
+# Python dependencies for Airflow DAGs
+# These will be installed in the Airflow Docker container
+
+# HTTP requests
+requests>=2.31.0
+apache-airflow-providers-http>=4.0.0
+
+# Data processing
+pandas>=2.0.0
+
+# Additional providers (uncomment as needed)
+# apache-airflow-providers-slack>=8.0.0  # For Slack notifications
+# apache-airflow-providers-postgres>=5.0.0  # For Postgres operators
+# apache-airflow-providers-ssh>=3.0.0  # For SSH operators
